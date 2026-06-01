@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+
+# Local GPU smoke tests (not part of the project)
+testtorch.py
+pytorch-test.py
+
+# Optional: keep only best checkpoint on GitHub (both are included by default)
+# policy_net.pt

@@ -1,0 +1,40 @@
+{
+  "weights": "policy_net_best.pt",
+  "games": 1,
+  "mean_max_tile": 512.0,
+  "best_max_tile": 512,
+  "results": [
+    {
+      "seed": null,
+      "steps": 439,
+      "total_reward": 338.0,
+      "max_tile": 512,
+      "final_board": [
+        [
+          2,
+          4,
+          16,
+          4
+        ],
+        [
+          512,
+          16,
+          32,
+          64
+        ],
+        [
+          4,
+          256,
+          8,
+          4
+        ],
+        [
+          2,
+          4,
+          32,
+          2
+        ]
+      ]
+    }
+  ]
+}
