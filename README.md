@@ -81,7 +81,3 @@ finetune.py          # phase-A fine-tuning
 play.py              # run agent & export results
 results/             # demo replays and summaries
 ```
-
-## License
-
-MIT (add a `LICENSE` file if you publish formally).
